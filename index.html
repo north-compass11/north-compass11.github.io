@@ -175,6 +175,11 @@
   .menu-item li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:.7rem;top:.3em}
   .menu-item .need{font-size:.8rem;color:var(--ink-soft);margin:8px 0 0}
   .menu-item .need b{color:var(--gold);font-weight:500}
+  /* モニター鑑定(無料・月5名)のカード(2026-12-22 追加) */
+  .menu-item.trial{border:1px solid var(--gold-line);border-radius:10px;padding:20px 18px;margin:4px 0 14px;background:rgba(212,178,94,.06)}
+  .menu-item.trial .lead{font-size:.9rem;color:var(--ink-soft);margin:10px 0 0;line-height:1.8}
+  .menu-item.trial .bridge{font-size:.85rem;color:var(--ink-soft);margin:12px 0 0}
+  .menu-item .label.line{background:none;color:var(--gold);border:1px solid var(--gold-line)}
   .menu-link{font-size:.85rem;margin:10px 0 0}
   .menu-link a{text-decoration:none;border-bottom:1px solid var(--gold-line)}
   .menu-link a::after{content:" →"}
@@ -204,21 +209,10 @@
     .spec{grid-template-columns:1fr;gap:2px 0}
     .spec dd{margin-bottom:12px}
   }
-  /* モニター募集(2026-12 再募集。締め切り後に消す) */
-  .monitor-bar{display:block;background:var(--gold);color:var(--navy-900);text-align:center;font-size:.86rem;font-weight:600;padding:10px 16px;text-decoration:none;line-height:1.6}
-  .monitor-bar:hover{background:#e0c272}
-  .monitor-box{border:1px solid var(--gold-line);border-radius:var(--radius);padding:28px 24px 12px;background:rgba(255,255,255,.03)}
-  .monitor-box h3{font-family:"Shippori Mincho",serif;font-size:1.05rem;color:var(--gold);margin:22px 0 10px}
-  .monitor-box h3:first-child{margin-top:0}
-  .monitor-box ol,.monitor-box ul{margin:0 0 1.2em;padding-left:1.4em}
-  .monitor-box li{margin-bottom:.4em}
-  .monitor-dm{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 8px}
 </style>
 </head>
 <body>
 
-<!-- ===== モニター募集の帯(2026-12 再募集。締め切り後に消す) ===== -->
-<a class="monitor-bar" href="#monitor"><span class="nb">無料モニター募集中（先着5名・12/22まで）</span> <span class="nb">― 2027年の流れと、あなたの軸 ▶ 詳しくはこちら</span></a>
 
 <!-- ===== HERO ===== -->
 <header class="hero">
@@ -308,6 +302,16 @@
     </div>
     <div class="voices">
       <div class="voice">
+        <p>とても細やかで丁寧な鑑定書をいただきました。「準備が整うまで動けない」「責任や期待を背負う場面で、かえって強くなるタイプ」など、まさにその通りで、思わず頷いてしまいました！</p>
+        <p>来年のことや、迷ったときに思い出してほしいことなども書いてくださり、とても参考になりました。</p>
+        <p class="who">― スタンダード鑑定を受けた方（STORES のレビューより）</p>
+      </div>
+      <div class="voice">
+        <p>特に印象に残ったのは、興味が広がりやすい一方で、自分なりの基準が高く、なかなかひとつに決めきれないという部分です。思い当たるところが多く、自分の行動や考え方を改めて振り返るきっかけになりました。</p>
+        <p>4つの占術の結果がひとつの軸につながっていて、内容もわかりやすく、読みやすい鑑定書でした。</p>
+        <p class="who">― スタンダード鑑定を受けた方（STORES のレビューより）</p>
+      </div>
+      <div class="voice">
         <p>いままで色んな占いを受けてきましたが、…頭の中の整理というか、答えが見つかった気がします。</p>
         <p>数秘や占星術など様々なパズルのワンピースずつが、ひとつに完成したような。歯車が一致したような感覚になりました。</p>
         <p class="who">― 鑑定を受けた方</p>
@@ -328,7 +332,7 @@
         <p class="who">― 鑑定を受けた方</p>
       </div>
     </div>
-    <p class="small center" style="margin-top:22px"><a href="#menu">鑑定メニューを見る →</a></p>
+    <p class="small center" style="margin-top:22px"><a href="https://north-compass11.stores.jp/items/6afb0b5550273bc991d91134/reviews" target="_blank" rel="noopener">STORES のレビューを見る →</a>　<a href="#menu">鑑定メニューを見る →</a></p>
   </div>
 </section>
 
@@ -385,7 +389,7 @@
       <p>迷ったときは、「誰のためか」ではなく「自分はどうしたいか」を、一度だけ紙に書き出してみてください。答えはもう、あなたの中にあることが多いはずです。</p>
       <p class="note">※実際のスタンダード鑑定では、4つの占術それぞれの読み解きと、それらを重ねたまとめをお届けします。</p>
     </div>
-    <div class="mihon">
+    <div class="mihon" id="mihon">
       <h3>鑑定書の見本</h3>
       <p class="lead">スタンダード鑑定は、A4・全9ページのPDFでお届けします。画像を押すと大きく表示されます。</p>
       <div class="grid">
@@ -399,39 +403,6 @@
   </div>
 </section>
 
-<!-- ===== モニター募集(2026-12 再募集。締め切り後に消す) ===== -->
-<section id="monitor">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">MONITOR</span>
-      <h2>無料モニター募集<br><small style="font-size:.95rem">（先着5名・12/22まで）</small></h2>
-      <div class="rule">✦</div>
-    </div>
-    <div class="monitor-box">
-      <p><span class="nb">テーマは</span><span class="nb">「2027年の流れと、</span><span class="nb">あなたの軸」。</span><br><span class="nb">いつものスタンダード鑑定</span><span class="nb">（数秘術・四柱推命・</span><span class="nb">西洋占星術・九星気学）に、</span><span class="nb">モニター特典として</span><span class="nb">「2027年の流れ」を</span><span class="nb">添えてお届けします。</span></p>
-      <h3>お申し込みの流れ</h3>
-      <ol>
-        <li>Instagram・X・Threads のいずれかの DM で「モニター希望」とお送りください</li>
-        <li>ノースから、ネットショップ（STORES）で使えるクーポンコードをお送りします</li>
-        <li>スタンダード鑑定をクーポンで0円にしてお申し込みください（備考欄に、生年月日と気になっていること）</li>
-        <li>お申し込みから7日以内（遅くとも12/28まで）に、メールで鑑定書をお届けします</li>
-      </ol>
-      <h3>お願いしたいこと</h3>
-      <ul>
-        <li>お届けのあと、ネットショップのレビューに感想をお寄せください</li>
-        <li>感想は、お名前を出さずにご紹介させていただくことがあります</li>
-        <li>11月のモニターにご参加くださった方は、今回は対象外です</li>
-      </ul>
-      <div class="monitor-dm">
-        <a class="btn monitor-dm-link" href="https://ig.me/m/north_compass11" target="_blank" rel="noopener" data-dm="instagram">Instagram で申し込む</a>
-        <a class="btn ghost monitor-dm-link" href="https://x.com/north_compass11" target="_blank" rel="noopener" data-dm="x">X から申し込む</a>
-        <a class="btn ghost monitor-dm-link" href="https://www.threads.com/@north_compass11" target="_blank" rel="noopener" data-dm="threads">Threads から申し込む</a>
-      </div>
-      <p class="small" style="text-align:center">先着5名に達したら、12/22より前でも締め切ります。</p>
-    </div>
-  </div>
-</section>
-
 <!-- ===== MENU ===== -->
 <section id="menu">
   <div class="wrap">
@@ -441,6 +412,19 @@
       <div class="rule">✦</div>
     </div>
     <div class="menu">
+      <div class="menu-item trial">
+        <span class="label">はじめての方へ</span> <span class="label line">毎月5名様まで</span>
+        <div class="menu-row"><h3>モニター鑑定</h3><span class="dots"></span><span class="price">無料</span></div>
+        <p class="lead"><span class="nb">数秘術・四柱推命・</span><span class="nb">西洋占星術・九星気学の</span><span class="nb">4つを重ねて、</span><span class="nb">あなたの"軸"を、</span><span class="nb">A4・2ページの</span><span class="nb">短い鑑定書（PDF）で</span><span class="nb">お届けします。</span></p>
+        <ul>
+          <li>お申し込みは、生年月日だけで大丈夫です</li>
+          <li>お申し込みから5日以内に、メールでお届けします</li>
+          <li>お届けのあとに、ひとこと感想をお聞かせください</li>
+          <li>その月の5名に達したら、翌月の受付になります</li>
+        </ul>
+        <p class="bridge">もっとくわしく読みたい方には、全9ページのスタンダード鑑定があります。（<a href="#mihon">鑑定書の見本を見る</a>）</p>
+        <p class="menu-link"><a class="monitor-form-link" href="https://docs.google.com/forms/d/e/1FAIpQLSc4zfVNBUerX3DeSVjJ1NKWzgoIDCJC69RLMwP4OFYpiaWZRQ/viewform" target="_blank" rel="noopener">モニター鑑定に申し込む</a></p>
+      </div>
       <div class="menu-item">
         <div class="menu-row"><h3>スタンダード鑑定</h3><span class="dots"></span><span class="price">3,000円<small>（税込）</small></span></div>
         <ul>
@@ -539,10 +523,10 @@
       gtag('event', 'apply_click', { link_url: this.href });
     });
   });
-  // モニター募集の DM ボタンのクリックを GA4 に送る(2026-12 再募集)
-  document.querySelectorAll('.monitor-dm-link').forEach(function (a) {
+  // モニター鑑定(Google フォーム)へのリンクのクリックを GA4 に送る(2026-12-22)
+  document.querySelectorAll('.monitor-form-link').forEach(function (a) {
     a.addEventListener('click', function () {
-      gtag('event', 'monitor_click', { dm: this.dataset.dm });
+      gtag('event', 'monitor_click', { dm: 'form' });
     });
   });
 </script>
